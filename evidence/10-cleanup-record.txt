@@ -1,0 +1,6 @@
+=== CLEANUP VERIFICATION ===
+Fri Jan  1 10:52:35 UTC 2027
+Remaining resources in rg-protech-rise-nathaniel-lab:
+Name                   Type                               Location
+---------------------  ---------------------------------  ----------
+rsv-protech-nathaniel  Microsoft.RecoveryServices/vaults  eastus

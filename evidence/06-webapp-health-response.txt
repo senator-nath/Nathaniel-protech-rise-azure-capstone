@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Content-Length: 53
+Content-Type: application/json
+Date: Fri, 01 Jan 2027 09:02:33 GMT
+Server: gunicorn
+Set-Cookie: ARRAffinity=00f4b9c2bc7bbba7dd3f25ee0118b3064f2c6a0aa49b4cae0902f270f1737d89;Path=/;HttpOnly;Secure;Domain=app-protech-nathaniel-18882.azurewebsites.net
+Set-Cookie: ARRAffinitySameSite=00f4b9c2bc7bbba7dd3f25ee0118b3064f2c6a0aa49b4cae0902f270f1737d89;Path=/;HttpOnly;SameSite=None;Secure;Domain=app-protech-nathaniel-18882.azurewebsites.net
+
+{"service":"protech-rise-webapp","status":"healthy"}

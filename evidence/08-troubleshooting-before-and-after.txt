@@ -1,0 +1,28 @@
+=== 1. BEFORE (Simulated outage) ===
+HTTP/1.1 403 Site Disabled
+Content-Length: 1148
+Connection: close
+Content-Type: text/html
+Date: Fri, 01 Jan 2027 10:04:02 GMT
+
+
+=== 2. CHECK (Inspect Web App state) ===
+Name                         State    Enabled
+---------------------------  -------  ---------
+app-protech-nathaniel-18882  Stopped  True
+
+=== 3. FIX (Start Web App) ===
+
+=== 4. AFTER / RETEST ===
+Name                         State    Enabled
+---------------------------  -------  ---------
+app-protech-nathaniel-18882  Running  True
+HTTP/1.1 200 OK
+Content-Length: 53
+Content-Type: application/json
+Date: Fri, 01 Jan 2027 10:05:33 GMT
+Server: gunicorn
+Set-Cookie: ARRAffinity=00f4b9c2bc7bbba7dd3f25ee0118b3064f2c6a0aa49b4cae0902f270f1737d89;Path=/;HttpOnly;Secure;Domain=app-protech-nathaniel-18882.azurewebsites.net
+Set-Cookie: ARRAffinitySameSite=00f4b9c2bc7bbba7dd3f25ee0118b3064f2c6a0aa49b4cae0902f270f1737d89;Path=/;HttpOnly;SameSite=None;Secure;Domain=app-protech-nathaniel-18882.azurewebsites.net
+
+{"service":"protech-rise-webapp","status":"healthy"}

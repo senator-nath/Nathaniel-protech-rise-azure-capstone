@@ -1,0 +1,16 @@
+=== AUTHENTICATED BLOB LIST (--auth-mode login) ===
+Name            Size    LastModified
+--------------  ------  -------------------------
+sample-doc.txt  51      2027-01-01T02:38:22+00:00
+
+=== ANONYMOUS HTTP REQUEST (Expected: 404/403 Denied) ===
+HTTP/1.1 409 Public access is not permitted on this storage account.
+Content-Length: 248
+Content-Type: application/xml
+Server: Blob Service Version 1.0 Microsoft-HTTPAPI/2.0
+x-ms-request-id: be9a5e12-801e-0015-3999-995e96000000
+Date: Fri, 01 Jan 2027 02:38:25 GMT
+
+﻿<?xml version="1.0" encoding="utf-8"?><Error><Code>PublicAccessNotPermitted</Code><Message>Public access is not permitted on this storage account.
+RequestId:be9a5e12-801e-0015-3999-995e96000000
+Time:2027-01-01T02:38:26.1549134Z</Message></Error>

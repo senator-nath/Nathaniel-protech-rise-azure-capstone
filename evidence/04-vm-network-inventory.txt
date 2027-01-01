@@ -1,0 +1,16 @@
+=== VM ===
+VM                    PrivateIP    PublicIP      Location
+--------------------  -----------  ------------  ----------
+vm-protech-nathaniel  10.0.0.4     20.42.17.114  eastus
+=== VNET ===
+VNet                      Prefix       Subnet                      SubnetPrefix
+------------------------  -----------  --------------------------  --------------
+vm-protech-nathanielVNET  10.0.0.0/16  vm-protech-nathanielSubnet  10.0.0.0/24
+=== CUSTOM NSG RULES ===
+
+=== DEFAULT INBOUND NSG RULES ===
+Priority    Name                           Access    Source             DestPort
+----------  -----------------------------  --------  -----------------  ----------
+65000       AllowVnetInBound               Allow     VirtualNetwork     *
+65001       AllowAzureLoadBalancerInBound  Allow     AzureLoadBalancer  *
+65500       DenyAllInBound                 Deny      *                  *

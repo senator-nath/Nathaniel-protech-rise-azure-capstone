@@ -1,0 +1,14 @@
+{
+  "environmentName": "AzureCloud",
+  "homeTenantId": "<redacted>",
+  "id": "<redacted>",
+  "isDefault": true,
+  "managedByTenants": [],
+  "name": "Azure subscription 1",
+  "state": "Enabled",
+  "tenantId": "<redacted>",
+  "user": {
+    "name": "<redacted>",
+    "type": "user"
+  }
+}
